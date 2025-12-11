@@ -208,4 +208,4 @@ Recommended minimal checks (useful even with high coverage): null checks, rental
 
 _________
 
-I contemplated adding these checks inside of RentalAgreement because I have the null/range checks inside of ToolRentalServiceImpl. 
+I contemplated adding these checks inside RentalAgreement because I have the null/range checks inside ToolRentalServiceImpl. For the sake of this demo, I will leave those checks inside ToolRentalServiceImpl and not duplicate them inside RentalAgreement.
